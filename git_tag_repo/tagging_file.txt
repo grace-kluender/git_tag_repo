@@ -1,2 +1,4 @@
 Here is a file that I will make several commits to.
 Currently, this file is in its first version.
+
+I need to add more information before I can finalize this project.
